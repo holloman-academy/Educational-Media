@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>butchersbeefcuts</title>
+<script type="text/javascript">
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+</head>
+
+<body onLoad="MM_preloadImages('cooked.gif')">
+<h1 style="color: #F4060A; font-family: 'Gill Sans', 'Gill Sans MT', 'Myriad Pro', 'DejaVu Sans Condensed', Helvetica, Arial, sans-serif; font-style: inherit; font-size: xx-large;"><img src="Beef.gif" width="560" height="83" alt=""/><a href="#" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','cooked.gif',1)"><img src="Raw.gif" alt="" width="144" height="83" id="Image2"></a></h1>
+<h3>Click on  the number areas to learn more about each cut of meat. <a href="https://www.thespruceeats.com/cuts-of-beef-chuck-loin-rib-brisket-and-more-995304" target="new">The Spruce Eats</a> website has more information about each cut of meat.</h3>
+<p><img src="COW_Pic_2.1.gif" alt="" width="736" height="600" usemap="#Map"/>
+  <map name="Map">
+    <area shape="poly" coords="36,298" href="#">
+    <area shape="poly" coords="459,257" href="#">
+    <area shape="circle" coords="506,174,38" href="#" onClick="MM_openBrWindow('ChuckInfo.html','','width=300,height=300')">
+    <area shape="circle" coords="403,296,37" href="#" onClick="MM_openBrWindow('PlateInfo.html','','width=300,height=300')">
+<area shape="circle" coords="382,175,49" href="#" onClick="MM_openBrWindow('RibInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="491,288,28" href="#" onClick="MM_openBrWindow('BrisketInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="260,412,39" href="#" onClick="MM_openBrWindow('ShankInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="257,176,37" href="#" onClick="MM_openBrWindow('ShortLoinInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="168,174,33" href="#" onClick="MM_openBrWindow('SirloinInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="263,309,31" href="#" onClick="MM_openBrWindow('FlankInfo.html','','width=300,height=300')">
+  <area shape="circle" coords="79,177,32" href="#" onClick="MM_openBrWindow('RoundInfo.html','','width=300,height=300')">
+  </map>
+</p>
+<hr>
+<p><em>Last Updated April 14, 2022</em>: jlcmanholloman@egmail.com,  	John Holloman</p>
+</body>
+</html>
